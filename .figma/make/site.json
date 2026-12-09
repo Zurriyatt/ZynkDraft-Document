@@ -1,0 +1,10 @@
+{
+  "description": "Create, format, upload, and share documents in a sleek workspace that helps individuals and teams keep drafts organized and accessible.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
