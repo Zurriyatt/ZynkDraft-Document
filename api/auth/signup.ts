@@ -2,8 +2,7 @@ import 'dotenv/config';
 
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
-import { supabase } from '../lib/client';
-
+import { supabase } from '../lib/client.js';
 export async function POST(req: Request): Promise<Response> {
   try {
     const {email, password, name } = await req.json();
