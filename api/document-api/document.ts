@@ -1,6 +1,6 @@
 import 'dotenv/config';
 import jwt, { JwtPayload } from "jsonwebtoken";
-import { supabase } from "../lib/client";
+import { supabase } from "../lib/client.js";
 
 interface AuthPayload extends JwtPayload { userId: string; }
 
